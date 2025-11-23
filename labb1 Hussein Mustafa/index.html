@@ -1,0 +1,29 @@
+    
+    <!-- uppgift 1 - Skapa HTML-fil och koppla script-->
+
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JS-övningar</title>
+  <!-- 
+    Reflektion uppgift 1
+
+ 1.  Om man placerar script-taggen i head utan egenskapen defer kan JavaScript börja köras innan hela sidan har laddats klart.
+    Då kan det bli problem om man försöker komma åt delar av sidan som ännu inte finns. 
+    Om man istället placerar script-taggen längst ner i body körs JavaScript först när sidan är färdigladdad,
+    vilket brukar vara tryggare och fungera bättre.
+    
+    2. Om man använder attributet defer i en script-tagg betyder det att JavaScript-filen får laddas samtidigt som HTML:en, 
+    men den väntar med att köras tills hela sidan är färdigladdad. 
+    På så sätt kan man ha script-taggen i head och ändå vara säker på att allt innehåll på sidan finns på plats när koden körs.
+
+    -->
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <h1>JavaScript-övningar</h1>
+  <p>Öppna DevTools-konsolen för att se output från script.js.</p>
+</body>
+</html>
